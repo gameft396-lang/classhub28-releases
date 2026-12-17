@@ -1,14 +1,14 @@
 {
   "captain": {
-    "versionCode": 7,
-    "versionName": "3.2.0",
+    "versionCode": 9,
+    "versionName": "4.0.0",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Captain.apk",
-    "notes": "V3: নতুন আইকন, navy+gold dashboard (Overview stats, দ্রুত কাজ, নিচে ট্যাব), গ্রুপ moderation fix।"
+    "notes": "V4-V8 একসাথে: Analytics, AI Question Scanner + Question Bank, Live Exam খসড়া, OMR Scanner।"
   },
   "student": {
-    "versionCode": 7,
-    "versionName": "2.2.0",
+    "versionCode": 9,
+    "versionName": "3.0.0",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Student.apk",
-    "notes": "V3: নতুন আইকন, royal blue dashboard (আজকের রুটিন, দ্রুত কাজ, নোটিশ), Discussion Groups — চ্যাট ট্যাব → গ্রুপ।"
+    "notes": "V4-V8 একসাথে: প্রশ্ন করুন, Practice Exam, আমার ফলাফল, নোটিফিকেশন সেন্টার।"
   }
 }
