@@ -1,14 +1,14 @@
 {
   "captain": {
-    "versionCode": 6,
-    "versionName": "3.1.0",
+    "versionCode": 7,
+    "versionName": "3.2.0",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Captain.apk",
-    "notes": "V2: premium navy+gold UI polish।"
+    "notes": "V3: নতুন আইকন, navy+gold dashboard (Overview stats, দ্রুত কাজ, নিচে ট্যাব), গ্রুপ moderation fix।"
   },
   "student": {
-    "versionCode": 6,
-    "versionName": "2.1.0",
+    "versionCode": 7,
+    "versionName": "2.2.0",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Student.apk",
-    "notes": "V2: রুটিন, অ্যাসাইনমেন্ট, ফাইল ডাউনলোড, বুকমার্ক, AI কে জিজ্ঞেস করো + Fact Check।"
+    "notes": "V3: নতুন আইকন, royal blue dashboard (আজকের রুটিন, দ্রুত কাজ, নোটিশ), Discussion Groups — চ্যাট ট্যাব → গ্রুপ।"
   }
 }
