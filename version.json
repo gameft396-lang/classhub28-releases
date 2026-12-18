@@ -1,14 +1,14 @@
 {
   "captain": {
-    "versionCode": 10,
-    "versionName": "4.1.0",
+    "versionCode": 11,
+    "versionName": "4.1.1",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Captain.apk",
-    "notes": "Supabase backend: Live Exam তৈরি/প্রকাশ, লাইভ মনিটর, Scanner AI উত্তর, OMR নম্বর, শিক্ষার্থী অনুমোদন।"
+    "notes": "জরুরি ফিক্স: server সংযোগ, Live Exam, মনিটর, Scanner AI, OMR, শিক্ষার্থী অনুমোদন ঠিক করা হয়েছে।"
   },
   "student": {
-    "versionCode": 10,
-    "versionName": "3.1.0",
+    "versionCode": 11,
+    "versionName": "3.1.1",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Student.apk",
-    "notes": "Supabase backend: Live Exam, AI কে জিজ্ঞেস করো, অ্যাসাইনমেন্ট জমা, নোটিফিকেশন, গ্রুপ চ্যাট।"
+    "notes": "জরুরি ফিক্স: server সংযোগ, AI উত্তর, Live Exam, Practice নমুনা প্রশ্ন, নিচের মেনু ঠিক করা হয়েছে।"
   }
 }
