@@ -1,13 +1,13 @@
 {
   "captain": {
-    "versionCode": 11,
-    "versionName": "4.1.1",
+    "versionCode": 12,
+    "versionName": "4.1.2",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Captain.apk",
     "notes": "জরুরি ফিক্স: server সংযোগ, Live Exam, মনিটর, Scanner AI, OMR, শিক্ষার্থী অনুমোদন ঠিক করা হয়েছে।"
   },
   "student": {
-    "versionCode": 11,
-    "versionName": "3.1.1",
+    "versionCode": 12,
+    "versionName": "3.1.2",
     "apkUrl": "https://raw.githubusercontent.com/gameft396-lang/classhub28-releases/main/ClassHub-Student.apk",
     "notes": "জরুরি ফিক্স: server সংযোগ, AI উত্তর, Live Exam, Practice নমুনা প্রশ্ন, নিচের মেনু ঠিক করা হয়েছে।"
   }
